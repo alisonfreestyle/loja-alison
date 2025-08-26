@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Virtual Avançada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Minha Loja Virtual</h1>
+        <nav>
+            <a href="#produtos">Produtos</a>
+            <a href="#carrinho">Carrinho</a>
+            <a href="#checkout">Checkout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="produtos">
+            <h2>Produtos</h2>
+            <div class="produtos-container" id="produtos-container"></div>
+        </section>
+
+        <section id="carrinho">
+            <h2>Carrinho</h2>
+            <ul id="carrinho-lista"></ul>
+            <p>Total: R$ <span id="total">0.00</span></p>
+        </section>
+
+        <section id="checkout">
+            <h2>Checkout</h2>
+            <form id="checkout-form">
+                <label>
+                    Nome:
+                    <input type="text" id="nome" required>
+                </label>
+                <label>
+                    E-mail:
+                    <input type="email" id="email" required>
+                </label>
+                <label>
+                    Endereço:
+                    <input type="text" id="endereco" required>
+                </label>
+                <button type="submit">Finalizar Compra</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Minha Loja Virtual</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
